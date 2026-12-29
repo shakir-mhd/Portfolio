@@ -19,7 +19,7 @@ export default function Footer({ onReplay }: { onReplay?: () => void }) {
         {/* Dynamic cycling headline matching Ruchit Designs proportions */}
         <div className="mb-10 sm:mb-12 overflow-visible">
           <h2 className="font-space font-bold text-[clamp(1.85rem,4.2vw,3.4rem)] leading-[1.25] tracking-[-0.025em] text-[#f0f0f0] overflow-visible">
-            Lets{' '}
+            Let&apos;s{' '}
             <span className="relative inline-flex items-baseline text-crimson font-script font-normal text-[1.2em] tracking-[0.03em] leading-normal pl-1.5 pr-3 py-1 pb-3 align-baseline overflow-visible">
               <AnimatePresence mode="wait" initial={false}>
                 <motion.span
