@@ -89,7 +89,7 @@ function PortfolioApp() {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, ease: EASE }}
           >
-            <main>
+            <main className="overflow-x-clip">
             <Hero
               onPlay={() => setPlaying(true)}
               onResume={() => setResumeOpen(true)}

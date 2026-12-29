@@ -145,7 +145,7 @@ export function Hero({
         </div>
 
         {/* Flanking Row: Aligned Beside Avatar at Baseline of SYSTEMS on Desktop, Clean Centered on Mobile (z-20) */}
-        <div className="hero-flanking-row flex flex-col sm:flex-row items-center sm:items-end justify-between w-full max-w-[1380px] mx-auto mt-4 sm:mt-7 relative z-[20] gap-4 sm:gap-6 text-center sm:text-left">
+        <div className="hero-flanking-row flex flex-col sm:flex-row items-center sm:items-end justify-between w-full max-w-[1380px] mx-auto mt-[72px] sm:mt-7 relative z-[20] gap-4 sm:gap-6 text-center sm:text-left">
           {/* Left: Bio narrative (Matching reference text styling, positioning & weight) */}
           <div className="max-w-[320px] sm:max-w-[420px]">
             <p
