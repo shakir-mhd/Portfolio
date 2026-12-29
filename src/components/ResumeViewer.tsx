@@ -26,7 +26,7 @@ export default function ResumeViewer({ onView }: { onView: () => void }) {
             Qualifications, experience, and projects in one view.
           </p>
           <p className="font-body text-sm leading-relaxed text-mist">
-            SLTC Cloud Computing degree track, NVQ Level 4 certification, institutional maritime OJT, and 4 production projects — view it here or take a copy with you.
+            SLTC Cloud Computing degree track, NVQ Level 4 certification, institutional maritime OJT, and 4 projects — view it here or take a copy with you.
           </p>
 
           <div className="flex flex-col gap-3">
@@ -139,14 +139,14 @@ export function ResumeSheet() {
               <p className="text-xs text-mist">Software Trainee (OJT)</p>
               <p className="text-[11px] text-smoke">2026 – Present • Colombo, Sri Lanka</p>
               <p className="text-xs text-bone/80 mt-1 leading-relaxed">
-                Architecting institutional learning platforms, trainee record databases in MySQL, and academic grading workflows.
+                Designing and developing a learning management system with PHP and MySQL (in development).
               </p>
             </div>
             <div>
-              <p className="font-bold text-bone text-sm">Full-Stack Independent Engineering</p>
-              <p className="text-xs text-mist">Lead Architect • Route Rescue LK</p>
+              <p className="font-bold text-bone text-sm">Group Project</p>
+              <p className="text-xs text-mist">Full-Stack Developer • Group project • Route Rescue LK</p>
               <p className="text-xs text-bone/80 mt-1 leading-relaxed">
-                Deployed live spatial incident reporting engine with Leaflet map markers, roadside emergency dispatch, and Vercel edge CI/CD.
+                I built the complete system, both front end and back end. Deployed spatial incident reporting engine with Leaflet map markers, roadside emergency dispatch, and Vercel CI/CD.
               </p>
             </div>
           </div>

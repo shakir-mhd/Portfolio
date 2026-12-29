@@ -19,11 +19,11 @@ function Intro() {
   return (
     <div className="flex w-full shrink-0 flex-col justify-center lg:w-[32vw]">
       <p className="mb-3 flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.32em] text-crimson-2">
-        <span className="h-px w-8 bg-crimson" /> {featuredProjects.length} Selected Works &bull; Production Systems
+        <span className="h-px w-8 bg-crimson" /> {featuredProjects.length} Selected Projects
       </p>
       <RevealText as="h2" text="PROJECTS" className="font-space font-bold text-[clamp(2.4rem,4.8vw,4.2rem)] leading-[0.95] tracking-[-0.035em] text-white" />
       <p className="mt-4 max-w-sm text-sm sm:text-base leading-relaxed text-mist">
-        Real production platforms, institutional LMS systems, and spatial road mapping software. Click any title to inspect the full case study.
+        Web platforms, institutional LMS systems, and spatial road mapping software. Click any title to inspect the full case study.
       </p>
       <p className="mt-6 hidden text-xs tracking-[0.24em] text-smoke lg:block">SCROLL TO BROWSE →</p>
     </div>

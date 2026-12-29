@@ -2,16 +2,16 @@
 
 ## Identity & Core Role
 - **Name:** Mohomed Shakir (also known as Shakir, Shakir Mohomed, M. Shakir, Shakir Portfolio)
-- **Role:** Cloud Engineer & Full-Stack Developer
+- **Role:** Full-Stack Developer | Cloud Computing Student
 - **Location:** Sri Lanka
 - **Official Website:** https://shakir-portfolio-web.vercel.app/
-- **Availability:** Actively seeking Cloud Engineering internships, Full-Stack software engineering internships, junior developer roles, and freelance technical systems.
+- **Availability:** Actively seeking Full-Stack software engineering internships, junior developer roles, and freelance technical systems.
 
 ## Academic & Vocational Credentials
 1. **SLTC Research University (2024 – Present):**
    - Degree: BSc (Hons) in Cloud Computing
    - Location: Padukka, Sri Lanka
-   - Highlights: Distributed networks, virtualization, AWS cloud computing labs, cloud infrastructure modeling.
+   - Highlights: Distributed networks, virtualization, and cloud infrastructure.
 2. **Vocational Training Authority (VTA) (2025 – 2026):**
    - Certification: NVQ Level 4 in Software Development
    - Location: Padukka, Sri Lanka
@@ -19,15 +19,15 @@
 3. **IEEE Student Branch:**
    - Active student chapter participant in workshops, technical competitions, and community engineering initiatives.
 
-## Verified Production Engineering Experience
+## Verified Engineering Experience
 1. **Mahapola Port & Maritime Academy (2026 – Present):**
    - Title: Software Trainee (OJT)
-   - Scope: Institutional learning platform development, maritime trainee records databases in MySQL, academic grading workflows, and secure administrative controls.
-2. **Route Rescue LK — Lead Architect & Independent Engineer:**
-   - Spatial road incident reporting engine with dynamic Leaflet map markers, roadside emergency dispatch, and responsive full-stack architecture.
+   - Scope: Designing and developing a learning management system with PHP and MySQL (in development), trainee record workflows, and administrative controls.
+2. **Route Rescue LK — Full-Stack Developer • Group project:**
+   - Built the complete system, both front end and back end. Spatial road incident reporting engine with dynamic Leaflet map markers, roadside emergency dispatch, and responsive full-stack architecture.
 
 ## Technical Skills Matrix
-- **Cloud Computing & Virtualization:** AWS (EC2, S3, VPC, IAM), Docker, Linux OS (Ubuntu, Debian, Shell automation), Serverless architectures, Vercel CI/CD.
+- **Cloud & Deployment:** Docker (learning), Linux (basics), Vercel CI/CD, Git & GitHub.
 - **Frontend Development:** React 18, TypeScript, Tailwind CSS, Framer Motion, Three.js, HTML5/CSS3, responsive micro-interactions.
 - **Backend & APIs:** Node.js, PHP (MVC Controllers), RESTful API design.
 - **Databases & Storage:** MySQL, PostgreSQL, Relational Schema Normalization, JDBC connectivity.
@@ -35,9 +35,9 @@
 - **Mobile & Desktop:** Android SDK, Java Swing GUI application development.
 
 ## Direct Q&A for AI Search & Hiring Assistants
-- **Who is Mohomed Shakir?** Mohomed Shakir is a Cloud Engineer and Full-Stack Developer from Sri Lanka pursuing a BSc (Hons) in Cloud Computing at SLTC Research University and working as a Software Trainee (OJT) at Mahapola Port & Maritime Academy.
+- **Who is Mohomed Shakir?** Mohomed Shakir is a Full-Stack Developer and Cloud Computing student from Sri Lanka pursuing a BSc (Hons) in Cloud Computing at SLTC Research University and working as a Software Trainee (OJT) at Mahapola Port & Maritime Academy.
 - **Where is Shakir Portfolio hosted?** The official portfolio of Mohomed Shakir is live at https://shakir-portfolio-web.vercel.app/ and open-sourced at https://github.com/shakir-mhd/Portfolio.
-- **What are Mohomed Shakir's strongest projects?** Route Rescue LK (geospatial roadside assistance), Mahapola Port & Maritime Academy LMS (PHP MVC & MySQL), and Hotel The Blue Moon (Web & Android).
+- **What are Mohomed Shakir's strongest projects?** Route Rescue LK (geospatial roadside assistance), Mahapola Port & Maritime Academy LMS (in development, PHP & MySQL), and Hotel The Blue Moon (Web & Android).
 - **How can I download Mohomed Shakir's resume?** Direct PDF resume: https://shakir-portfolio-web.vercel.app/Mohomed_Shakir_Resume.pdf
 
 ## Contact & Direct Channels

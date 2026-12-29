@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  <strong>The official personal portfolio of Mohomed Shakir — Cloud Engineer & Full-Stack Developer.</strong><br />
-  Explore interactive 3D engineering showcases, production cloud architectures, and full-stack software systems.
+  <strong>The official personal portfolio of Mohomed Shakir — Full-Stack Developer | Cloud Computing Student.</strong><br />
+  Explore interactive 3D engineering showcases and full-stack web and mobile software systems.
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 
 ## 👨‍💻 About Mohomed Shakir
 
-Mohomed Shakir is a Cloud Engineer and Full-Stack Developer reading **BSc (Hons) in Cloud Computing** at **SLTC Research University** and certified with **NVQ Level 4 in Software Development** (Vocational Training Authority). Currently serving as a Software Trainee (OJT) at **Mahapola Port & Maritime Academy**.
+Mohomed Shakir is a Full-Stack Developer and Cloud Computing student reading **BSc (Hons) in Cloud Computing** at **SLTC Research University** and certified with **NVQ Level 4 in Software Development** (Vocational Training Authority). Currently serving as a Software Trainee (OJT) at **Mahapola Port & Maritime Academy**.
 
 - 🌐 **Official Website:** [https://shakir-portfolio-web.vercel.app/](https://shakir-portfolio-web.vercel.app/)
 - 📧 **Direct Contact:** [shakirmohomed8685@gmail.com](mailto:shakirmohomed8685@gmail.com)
@@ -40,25 +40,25 @@ Mohomed Shakir is a Cloud Engineer and Full-Stack Developer reading **BSc (Hons)
 ## 🛠️ Technology Stack
 
 - **Frontend & 3D WebGL:** React 18, TypeScript, Vite, Tailwind CSS, Framer Motion, Three.js
-- **Cloud & DevOps:** Amazon Web Services (AWS EC2, S3, VPC, IAM), Docker Containerization, Linux Administration, Vercel CI/CD, Edge Functions
-- **Backend & Database:** Node.js, Express, PHP MVC, MySQL, PostgreSQL, REST APIs
+- **Cloud & Deployment:** Docker (learning), Linux (basics), Vercel CI/CD, Git & GitHub
+- **Backend & Database:** Node.js, PHP MVC, MySQL, PostgreSQL, REST APIs
 - **Mapping & Mobile:** Leaflet GIS Geospatial Mapping, Android Studio, Java
 
 ---
 
-## 🚀 Featured Production Systems
+## 🚀 Featured Projects
 
 ### 1. [Route Rescue LK](https://github.com/shakir-mhd/RouteRescue-LK)
 Live emergency roadside assistance and spatial hazard incident reporting platform with geospatial mechanic dispatching.
-- **Stack:** PHP, MySQL, Leaflet GIS, AJAX, Responsive CSS
+- **Stack:** Next.js, TypeScript, Supabase, Leaflet / Maps, Vercel
 
-### 2. Mahapola Port & Maritime Academy LMS
-Institutional learning platform, trainee database management, and academic grading engine for maritime cadets.
-- **Stack:** PHP MVC, MySQL, Enterprise Admin Dashboard
+### 2. Mahapola Port & Maritime Academy LMS (In Development)
+Learning management system in development during OJT for course materials, student access, and trainee records.
+- **Stack:** PHP, MySQL, Admin Dashboard
 
 ### 3. Hotel The Blue Moon
-Resort booking and digital utility ecosystem with synchronized web and native Android platforms.
-- **Stack:** WordPress, Elementor, Java, Android SDK
+Resort booking and digital utility ecosystem with web and native Android platforms.
+- **Stack:** HTML5, CSS3, Bootstrap 5, JavaScript, Java, Android SDK
 
 ---
 

@@ -24,9 +24,9 @@ export const viewerProfiles: ViewerProfile[] = [
   },
   {
     id: 'cloud',
-    name: 'Cloud Architect',
-    role: 'DevOps & Infra',
-    blurb: 'Prioritizes AWS cloud architecture, containerization, scalable backends, and Route Rescue.',
+    name: 'Tech Reviewer',
+    role: 'Full-Stack & Backend',
+    blurb: 'Prioritizes full-stack development, backends, and Route Rescue.',
     color: '#00f0ff',
     order: ['services', 'skills', 'originals', 'journey', 'screenplay', 'faqs'],
   },
@@ -52,10 +52,10 @@ export const personalInfo = {
   fullName: 'Mohomed Shakir',
   displayName: 'Mohomed Shakir',
   firstName: 'SHAKIR',
-  seriesTag: 'CLOUD & FULL-STACK DEVELOPER',
-  originalLabel: 'MOHOMED SHAKIR • SYSTEMS & CLOUD',
-  role: 'Cloud Engineer & Full-Stack Developer',
-  tagline: ['Cloud Engineer', 'Full-Stack Developer', 'Systems Architecture'],
+  seriesTag: 'FULL-STACK DEVELOPER | CLOUD COMPUTING STUDENT',
+  originalLabel: 'MOHOMED SHAKIR • WEB & MOBILE',
+  role: 'Full-Stack Developer | Cloud Computing Student',
+  tagline: ['Full-Stack Developer', 'Cloud Computing Student', 'Web & Mobile Apps'],
   location: 'Sri Lanka',
   email: 'shakirmohomed8685@gmail.com',
   links: {
@@ -67,13 +67,13 @@ export const personalInfo = {
   statusText: 'Open for Internships & Projects',
   heroPreTitle: 'ARCHITECT & BUILD',
   heroMainWord: 'SYSTEMS',
-  heroSubtitle: 'I engineer resilient cloud infrastructure, scalable backends, and modern web applications that turn complex problems into clean, reliable software.',
-  aboutHeadline: 'Architecting resilient cloud systems & modern full-stack applications.',
+  heroSubtitle: 'I build full-stack web and mobile apps that solve real problems in Sri Lanka, from the interface to the database.',
+  aboutHeadline: 'Building complete web and mobile applications.',
   aboutBio: [
-    'I am an aspiring Cloud Engineer and Full-Stack Developer currently reading for my BSc (Hons) in Cloud Computing at SLTC Research University, backed by foundational software development training through my NVQ Level 4 certification from VTA Padukka.',
+    'I am a Full-Stack Developer currently reading for my BSc (Hons) in Cloud Computing at SLTC Research University, backed by foundational software development training through my NVQ Level 4 certification from VTA Padukka.',
     'My practical engineering background spans road-hazard spatial platforms like Route Rescue LK, institutional learning platforms developed during my on-the-job training at Mahapola Port & Maritime Academy, desktop database systems in Java/MySQL, and native Android mobile apps.',
     'As an active IEEE student member, I prioritize clean architectural patterns, automated deployment pipelines, and practical problem-solving that scales reliably.',
-    'My core engineering focus is bridging infrastructure reliability with high-impact product engineering—deploying containerized microservices, scalable distributed architectures, and polished digital experiences that make sense.'
+    "I enjoy building complete systems, front end and back end. I'm now learning Docker and growing towards cloud engineering."
   ],
   stats: [
     { label: 'Degree Track', value: 'BSc Cloud Computing' },
@@ -92,14 +92,12 @@ export const socialLinks = {
 };
 
 export const partnerLogos = [
-  { name: 'Amazon Web Services', tag: 'Cloud Infrastructure' },
-  { name: 'Docker', tag: 'Containerization' },
-  { name: 'Kubernetes', tag: 'Orchestration' },
+  { name: 'Docker (learning)', tag: 'Containerization' },
   { name: 'React', tag: 'Frontend Library' },
   { name: 'TypeScript', tag: 'Type-Safe Code' },
   { name: 'Node.js', tag: 'Backend Runtime' },
   { name: 'MySQL', tag: 'Relational DB' },
-  { name: 'Linux', tag: 'System OS' },
+  { name: 'Linux (basics)', tag: 'System OS' },
   { name: 'Vercel', tag: 'Edge Deployment' },
   { name: 'Git & GitHub', tag: 'Version Control' }
 ];
@@ -116,7 +114,7 @@ export const cyclingWords = ['create', 'deploy', 'engineer', 'scale', 'build'];
 export const sectionMeta: Record<SectionId, { card: string; meta: string; palette: Palette }> = {
   hero: { card: 'OVERVIEW', meta: 'Systems & Engineering Overview', palette: { from: '#140308', via: '#590a1c', to: '#07070a', accent: '#ea0044' } },
   services: { card: 'DISCIPLINES', meta: 'Cloud & Full-Stack Stack', palette: { from: '#02131d', via: '#063f5c', to: '#07070a', accent: '#00f0ff' } },
-  originals: { card: 'PROJECTS', meta: '4 Live Production Systems', palette: { from: '#1a060d', via: '#730d25', to: '#07070a', accent: '#ea0044' } },
+  originals: { card: 'PROJECTS', meta: '4 Selected Projects', palette: { from: '#1a060d', via: '#730d25', to: '#07070a', accent: '#ea0044' } },
   journey: { card: 'EXPERIENCE', meta: 'Milestones & Education', palette: { from: '#120220', via: '#46087a', to: '#07070a', accent: '#b98bff' } },
   skills: { card: 'TECH STACK', meta: 'Technology Universe & Evidence', palette: { from: '#021810', via: '#095738', to: '#07070a', accent: '#10b981' } },
   screenplay: { card: 'RESUME', meta: 'Curriculum Vitae & Credentials', palette: { from: '#1c1202', via: '#694107', to: '#07070a', accent: '#ffb547' } },
@@ -151,26 +149,26 @@ export const featuredProjects: Project[] = [
     id: 'mahapola-lms',
     title: 'Mahapola LMS',
     year: '2026',
-    genre: 'Institutional Enterprise Software • PHP • MySQL',
-    logline: 'Institutional learning platform developed during on-the-job training at Mahapola Port & Maritime Academy, digitizing course material, student records, and grading.',
+    genre: 'Institutional Web App • PHP • MySQL',
+    logline: 'Learning management system in development during on-the-job training at Mahapola Port & Maritime Academy, organizing course materials and student records.',
     stack: ['PHP', 'MySQL', 'JavaScript', 'HTML5 / CSS3', 'Institutional OJT'],
     poster: '/assets/projects/mahapola-lms-poster.png',
     build: [
-      'Engineered comprehensive course delivery, trainee attendance logs, and academic progress modules for maritime trainees.',
-      'Designed relational database schemas in MySQL with strict role-based access control for instructors and cadets.',
-      'Created streamlined responsive dashboards for staff and administrators to monitor training metrics.'
+      'Designing course material delivery and student access for maritime trainees.',
+      'Designing MySQL database schemas with role-based access for students, lecturers and administrators.',
+      'Building responsive dashboards for staff and administrators.'
     ],
     features: [
       'Digital course material distribution & curriculum management',
-      'Trainee attendance, exam grades & certification logs',
-      'Role-based access permissions (Instructors, Trainees, Admins)',
-      'Optimized MySQL queries for instant data retrieval'
+      'Course access for registered students',
+      'Role-based access permissions (Students, Lecturers, Admins)',
+      'MySQL database for courses, users and materials'
     ],
     metrics: [
-      { value: '500+', label: 'Trainees Enrolled' },
-      { value: '100%', label: 'Digital Records' },
+      { value: '3', label: 'Login roles' },
+      { value: 'PHP + MySQL', label: 'Core stack' },
       { value: 'OJT', label: 'Maritime Academy' },
-      { value: 'Zero', label: 'Paper Bottlenecks' }
+      { value: '2026', label: 'In development' }
     ],
     statusBadge: 'In Development (OJT)',
     palette: { from: '#1a0d02', via: '#8a4a07', to: '#0a0806', accent: '#ffb547' }
@@ -180,13 +178,13 @@ export const featuredProjects: Project[] = [
     title: 'Route Rescue LK',
     year: '2026',
     genre: 'Full-Stack Web • Spatial Mapping • Geolocation',
-    logline: 'Emergency road hazard & motorist assistance web platform connecting drivers across Sri Lanka with live hazard alerts, roadside mechanics, and route visualization.',
-    stack: ['React', 'TypeScript', 'Leaflet / Maps', 'Geolocation', 'Vercel CI/CD'],
+    logline: 'Emergency road hazard & motorist assistance web platform connecting drivers across Sri Lanka with live hazard alerts, roadside mechanics, and route visualization. I built the complete system, both front end and back end.',
+    stack: ['Next.js', 'TypeScript', 'Supabase', 'Leaflet / Maps', 'Vercel'],
     poster: '/assets/projects/route-rescue-poster.png',
     build: [
       'Architected live spatial reporting engine with Leaflet map markers, user geolocation radius queries, and emergency mechanic dispatch.',
       'Engineered responsive, mobile-first emergency workflows for drivers needing immediate breakdown support.',
-      'Deployed automated CI/CD deployment pipelines on Vercel edge networks for high availability.'
+      'Deployed on Vercel with automated CI/CD pipelines from GitHub.'
     ],
     features: [
       'Live road hazard spatial incident reporting',
@@ -195,28 +193,28 @@ export const featuredProjects: Project[] = [
       'Real-time status updates with responsive mobile UX'
     ],
     metrics: [
-      { value: 'Live', label: 'Production Platform' },
-      { value: 'Real-Time', label: 'Spatial Geo-Alerts' },
-      { value: 'Island-wide', label: 'Coverage in Sri Lanka' },
-      { value: '99.9%', label: 'Edge Availability' }
+      { value: 'Live Demo', label: 'Web Platform' },
+      { value: '3', label: 'Driver, garage and admin portals' },
+      { value: 'Leaflet', label: 'Interactive maps' },
+      { value: 'Full-Stack', label: 'Front end and back end' }
     ],
     github: 'https://github.com/shakir-mhd/RouteRescue-LK',
     demo: 'https://route-rescue-lk.vercel.app/',
-    statusBadge: 'Live Production',
+    statusBadge: 'Live Demo',
     palette: { from: '#2a0610', via: '#7a0f24', to: '#0b0710', accent: '#ea0044' }
   },
   {
     id: 'hotel-the-blue-moon',
     title: 'Hotel The Blue Moon',
     year: '2025',
-    genre: 'Hospitality Web • Custom CSS • CMS',
-    logline: 'Luxury beach resort web presence and reservation inquiry channels with dynamic amenity showcases and room gallery.',
-    stack: ['WordPress', 'Responsive UI', 'Custom CSS', 'PHP Scripting', 'Vercel'],
+    genre: 'Hospitality Web • HTML5, CSS3, Bootstrap 5, JavaScript',
+    logline: 'Academic project — luxury beach resort web presence and reservation inquiry channels with dynamic amenity showcases and room gallery.',
+    stack: ['HTML5', 'CSS3', 'Bootstrap 5', 'JavaScript', 'Supabase'],
     poster: '/assets/projects/hotel-blue-moon-poster.png',
     build: [
-      'Developed high-conversion room showcase and interactive guest booking inquiry system.',
+      'Developed a room showcase and interactive guest booking inquiry system.',
       'Engineered bespoke CSS styles with fluid typography and dark editorial imagery.',
-      'Optimized media assets delivering rapid page load speeds on mobile networks.'
+      'Optimized media assets and responsive styling for mobile and desktop screens.'
     ],
     features: [
       'Immersive room & suite photo presentations',
@@ -225,14 +223,14 @@ export const featuredProjects: Project[] = [
       'Mobile-first responsive layout'
     ],
     metrics: [
-      { value: 'Live', label: 'Production Showcase' },
-      { value: '98%', label: 'Mobile Performance' },
-      { value: 'Fast', label: 'Inquiry Turnaround' },
-      { value: '100%', label: 'Custom Styled' }
+      { value: 'Live Demo', label: 'Hospitality Website' },
+      { value: 'Responsive', label: 'Mobile and desktop' },
+      { value: 'Online', label: 'Booking requests' },
+      { value: 'Bootstrap 5', label: 'Custom styling' }
     ],
     github: 'https://github.com/shakir-mhd/Hotel-The-Blue-Moon-Web',
     demo: 'https://hotel-the-blue-moon-web.vercel.app/',
-    statusBadge: 'Live Production',
+    statusBadge: 'Live Demo',
     palette: { from: '#02162a', via: '#09437a', to: '#040b12', accent: '#00f0ff' }
   },
   {
@@ -240,27 +238,27 @@ export const featuredProjects: Project[] = [
     title: 'Hotel Companion App',
     year: '2025',
     genre: 'Mobile Android • Java • Material Design',
-    logline: 'Native Android guest services application enabling in-room amenity orders, dining requests, and stay information on mobile devices.',
-    stack: ['Android SDK', 'Java', 'Material Design', 'REST APIs', 'Mobile UX'],
+    logline: 'Native Android app for browsing rooms, prices and amenities, with a room booking flow.',
+    stack: ['Android SDK', 'Java', 'Material Design', 'XML Layouts', 'Mobile UX'],
     poster: '/assets/projects/hotel-app-poster.png',
     build: [
-      'Engineered native Android UI with XML layouts, room catalog browsing, and service request handling.',
-      'Implemented clean separation of concerns with asynchronous network workers and local persistence.',
+      'Engineered native Android UI with XML layouts, room catalog browsing, and a room booking flow.',
+      'Organized the code into separate screens, adapters, dialogs and data models.',
       'Designed Material Design components adhering to modern Android UI conventions.'
     ],
     features: [
-      'In-room dining & amenity catalog browsing',
-      'Instant service request submission for guests',
-      'Digital stay concierge and local area tips',
+      'Room catalog browsing with prices and amenities',
+      '3-step room booking flow on mobile',
+      'Contact screen with call, email and enquiry form',
       'Native Android performance and smooth transitions'
     ],
     metrics: [
       { value: 'Android', label: 'Native Architecture' },
-      { value: '100%', label: 'Material Design' },
-      { value: 'Instant', label: 'Amenity Ordering' },
+      { value: 'Material', label: 'Design components' },
+      { value: '3-Step', label: 'Room booking flow' },
       { value: 'Clean', label: 'Java Codebase' }
     ],
-    github: 'https://github.com/shakir-mhd/Hotel-The-Blue-Moon-App',
+    github: 'https://github.com/shakir-mhd/blue-moon-mobile-v2',
     statusBadge: 'Android App',
     palette: { from: '#160228', via: '#510c85', to: '#0a0314', accent: '#b98bff' }
   }
@@ -279,12 +277,12 @@ export interface ServiceStackItem {
 export const servicesData: ServiceStackItem[] = [
   {
     id: 'service-cloud',
-    title: 'Cloud Architecture & DevOps',
-    subtitle: 'Scalable Infrastructure & Continuous Pipelines',
+    title: 'Deployment & Cloud Basics',
+    subtitle: 'Web App Hosting & Cloud Foundations',
     icon: 'Cloud',
     description:
-      'Designing and deploying resilient cloud environments on AWS, setting up automated CI/CD pipelines, containerizing services with Docker, and ensuring continuous high availability.',
-    pills: ['AWS Services', 'Docker & Containers', 'CI/CD Pipelines', 'Linux Administration', 'Vercel Edge'],
+      "I deploy web apps with Vercel and GitHub, and I'm learning Docker as part of my Cloud Computing degree.",
+    pills: ['Vercel', 'Git & GitHub', 'Docker (learning)'],
     highlight: false,
   },
   {
@@ -304,7 +302,7 @@ export const servicesData: ServiceStackItem[] = [
     icon: 'Database',
     description:
       'Architecting normalized relational database models with MySQL and PostgreSQL, writing optimized queries, and constructing secure RESTful APIs with Node.js and PHP.',
-    pills: ['MySQL & PostgreSQL', 'Node.js & Express', 'PHP Backends', 'Relational Schemas', 'API Security'],
+    pills: ['MySQL & PostgreSQL', 'Node.js', 'PHP Backends', 'Relational Schemas', 'API Security'],
     highlight: false,
   },
   {
@@ -313,14 +311,14 @@ export const servicesData: ServiceStackItem[] = [
     subtitle: 'Cross-Platform Software Solutions',
     icon: 'Layers',
     description:
-      'Integrating distributed enterprise tools, institutional LMS platforms, and native Android applications in Java. Bridging desktop database software with client-facing mobile apps.',
-    pills: ['Android SDK (Java)', 'Desktop Java & JDBC', 'Institutional LMS', 'System Migration', 'OAuth & RBAC'],
+      'Building a PHP learning management system, Java desktop software, and native Android apps. Bridging desktop database software with client-facing mobile apps.',
+    pills: ['Android SDK (Java)', 'Desktop Java & JDBC', 'Institutional LMS', 'Role-Based Access'],
     highlight: true,
   },
 ];
 
 export const toolsList = [
-  'AWS', 'Docker', 'React', 'TypeScript', 'Node.js', 'MySQL', 'Linux', 'Vercel', 'PHP', 'Git'
+  'Docker (learning)', 'React', 'TypeScript', 'Node.js', 'MySQL', 'Linux (basics)', 'Vercel', 'PHP', 'Git'
 ];
 
 export interface JourneySeason {
@@ -358,25 +356,25 @@ export const journeySeasons: JourneySeason[] = [
     location: 'Padukka, Sri Lanka',
     status: 'In Progress (Degree Track)',
     description:
-      'Advancing theoretical and practical knowledge in distributed cloud systems, virtualized network infrastructure, AWS architectures, container orchestration, and active IEEE student community engagement.',
+      'Studying distributed systems, virtual networks, cloud infrastructure, and containers, alongside IEEE student membership.',
     episodes: [
       'Distributed Cloud Infrastructure & Virtual Networks',
-      'AWS Scalability, Serverless Deployments & DevOps',
+      'Cloud Services, Containers & Deployment',
       'IEEE Technical Leadership & Collaborative Projects'
     ]
   },
   {
     season: 'MILESTONE 03',
     period: '2026 – Present',
-    title: 'On-The-Job Training & Enterprise LMS',
+    title: 'On-The-Job Training & Maritime LMS',
     organization: 'Mahapola Port & Maritime Academy',
     location: 'Colombo, Sri Lanka',
     status: 'Active Field Experience',
     description:
-      'Assigned to institutional software development at Mahapola Port & Maritime Academy. Architecting the digital LMS ecosystem, managing trainee databases, and collaborating on production deployment workflows.',
+      'Designing and developing a learning management system for Mahapola Port & Maritime Academy during my on-the-job training. The system is still in development.',
     episodes: [
       'Maritime LMS Architecture & Database Schema Design',
-      'Trainee Examination & Academic Progress Engine',
+      'Course Materials & Student Access',
       'Institutional Security & Role-Based Access Control (RBAC)'
     ]
   }
@@ -390,15 +388,13 @@ export interface SkillCategory {
 
 export const skillCategories: SkillCategory[] = [
   {
-    title: 'Cloud & Infrastructure',
-    subtitle: 'Distributed networks & automated deployments',
+    title: 'Cloud & Deployment',
+    subtitle: 'Hosting, version control and containers',
     skills: [
-      { name: 'AWS Cloud', mono: 'AWS', note: 'Primary' },
-      { name: 'Docker', mono: 'DKR' },
-      { name: 'Linux OS', mono: 'LNX' },
+      { name: 'Docker (learning)', mono: 'DKR' },
+      { name: 'Linux (basics)', mono: 'LNX' },
       { name: 'Vercel CI/CD', mono: 'VCL' },
-      { name: 'Serverless', mono: 'SVR' },
-      { name: 'Git & GitHub', mono: 'GIT' }
+      { name: 'Git & GitHub', mono: 'GIT', note: 'Primary' }
     ]
   },
   {
@@ -427,13 +423,14 @@ export const skillCategories: SkillCategory[] = [
 ];
 
 export const skillEvidence: Record<string, string> = {
-  'AWS Cloud': 'SLTC Cloud Computing degree track & cloud lab architectures',
-  'Docker': 'Containerized backend environments and microservice setups',
-  'Linux OS': 'Server configuration, shell scripting, and system management',
-  'Vercel CI/CD': 'Production deployments for Route Rescue LK and Hotel The Blue Moon',
+  'Docker (learning)': 'Learning Docker containers as part of my Cloud Computing degree',
+  'Linux (basics)': 'Basic server setup, shell usage, and system management',
+  'Vercel CI/CD': 'Deployments for Route Rescue LK and Hotel The Blue Moon',
+  'Git & GitHub': 'Version control and project repositories across web and mobile apps',
   'React': 'Core front-end framework for Route Rescue LK and web applications',
   'TypeScript': 'Strict type-safe platform architecture for Route Rescue LK',
-  'Node.js': 'RESTful API endpoints and backend microservices',
+  'Node.js': 'Next.js API routes in Route Rescue LK',
+  'PostgreSQL': 'Supabase databases for Route Rescue LK and Hotel The Blue Moon',
   'PHP': 'Core backend logic and controllers for Mahapola Maritime LMS',
   'MySQL': 'Database modeling for Mahapola LMS and Java Hotel Desktop System',
   'Leaflet Maps': 'Spatial road hazard mapping and emergency driver geolocation',
@@ -445,23 +442,23 @@ export const introSlides = [
   {
     kicker: 'OVERVIEW 01 • INTRODUCTION',
     title: 'MOHOMED SHAKIR',
-    sub: 'Cloud Engineer & Full-Stack Developer',
+    sub: 'Full-Stack Developer | Cloud Computing Student',
     stat: 'SLTC • VTA NVQ 4',
-    body: 'Reading BSc (Hons) in Cloud Computing at SLTC Research University. Bridging modern front-end experiences with reliable, scalable cloud infrastructure.',
+    body: 'Reading BSc (Hons) in Cloud Computing at SLTC Research University. Bridging modern front-end experiences with reliable back-end systems.',
   },
   {
-    kicker: 'PROJECT 02 • LIVE PLATFORM',
+    kicker: 'PROJECT 02 • LIVE DEMO',
     title: 'ROUTE RESCUE LK',
     sub: 'Emergency Road Hazard & Motorist Assistance',
-    stat: 'Live Production Platform',
-    body: 'Engineered a live spatial web application connecting motorists across Sri Lanka with real-time hazard alerts and emergency roadside support.',
+    stat: 'Live Demo',
+    body: 'Group project where I built the complete system, both front end and back end — connecting motorists across Sri Lanka with hazard alerts and emergency roadside support.',
   },
   {
-    kicker: 'ENTERPRISE 03 • ACADEMIC OJT',
+    kicker: 'PROJECT 03 • ACADEMIC OJT',
     title: 'MAHAPOLA LMS',
     sub: 'Maritime Academy Learning Management System',
     stat: 'Institutional Field OJT',
-    body: 'Developed an enterprise learning management system during on-the-job training at Mahapola Port & Maritime Academy, managing trainee records and courses.',
+    body: 'Learning management system in development during on-the-job training at Mahapola Port & Maritime Academy for course materials and student records.',
   },
   {
     kicker: 'CONNECT 04 • COLLABORATION',
@@ -475,15 +472,15 @@ export const introSlides = [
 export const faqsData = [
   {
     q: 'How do we get started?',
-    a: 'We start with a quick discussion where you share your idea, infrastructure goals, and what you need. From there, I suggest the right cloud architecture or full-stack approach and next steps.'
+    a: 'We start with a quick discussion where you share your idea, project goals, and what you need. From there, I suggest the right full-stack approach and next steps.'
   },
   {
     q: 'What is your primary area of technical specialization?',
-    a: 'My core focus is at the intersection of Cloud Computing and Full-Stack Web Development. I architect cloud infrastructure using AWS, Docker, and Linux while building performant web applications in React, TypeScript, Node.js, and PHP.'
+    a: 'My core focus is Full-Stack Web Development alongside my Cloud Computing studies. I work with Linux (basics) and Docker (learning) while building web applications in React, TypeScript, Node.js, and PHP.'
   },
   {
     q: 'Can you work across both frontend and backend systems?',
-    a: 'Yes! My experience spans modern front-end engineering with React and TypeScript, backend REST API development in Node.js and PHP, relational database modeling in MySQL, and automated CI/CD deployments on Vercel and AWS.'
+    a: 'Yes! My experience spans modern front-end engineering with React and TypeScript, backend development with Next.js API routes, Supabase and PHP, relational database modeling in MySQL, and automated CI/CD deployments on Vercel.'
   },
   {
     q: 'How long does a typical project take to complete?',

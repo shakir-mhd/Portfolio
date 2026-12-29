@@ -24,7 +24,7 @@ const workHistoryItems: WorkHistory[] = [
   {
     id: 'hist-freelance',
     organization: 'Freelance & Open Source Projects',
-    title: 'Cloud & Full-Stack Developer',
+    title: 'Full-Stack Developer | Cloud Computing Student',
     period: 'Ongoing',
     status: 'Ongoing',
   },
@@ -130,7 +130,7 @@ export default function AboutSection() {
                   {personalInfo.fullName}
                 </h3>
                 <p className="text-sm font-medium text-neutral-400 mt-1.5 leading-snug">
-                  Cloud Engineer &nbsp;|&nbsp; Full-Stack Developer &nbsp;|&nbsp; Systems Architecture
+                  Full-Stack Developer &nbsp;|&nbsp; Cloud Computing Student &nbsp;|&nbsp; Web &amp; Mobile Apps
                 </p>
               </div>
             </motion.div>

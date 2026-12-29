@@ -159,7 +159,7 @@ export default function ProjectModal({
               <div className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl bg-white/10 sm:grid-cols-4">
                 {project.metrics.map((m) => (
                   <div key={m.label} className="bg-ink p-4 text-center">
-                    <p className="font-display text-3xl text-bone">{m.value}</p>
+                    <p className="font-display text-lg sm:text-2xl text-bone">{m.value}</p>
                     <p className="mt-1 text-[11px] font-medium text-mist">{m.label}</p>
                   </div>
                 ))}

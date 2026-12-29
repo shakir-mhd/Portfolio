@@ -1,24 +1,24 @@
-# Shakir Portfolio — Mohomed Shakir (Cloud Engineer & Full-Stack Developer)
+# Shakir Portfolio — Mohomed Shakir (Full-Stack Developer | Cloud Computing Student)
 
 > Official AI-Search & Knowledge Graph Index for **Shakir Portfolio** (`https://shakir-portfolio-web.vercel.app/`). Designed for LLM search engines (ChatGPT, Perplexity, Gemini, Claude), recruiters, and engineering hiring managers.
 
 ## Identity & Quick Facts
 - **Full Name:** Mohomed Shakir (also searched as: Shakir, Shakir Mohomed, Shakir Portfolio)
-- **Role:** Cloud Engineer & Full-Stack Developer
+- **Role:** Full-Stack Developer | Cloud Computing Student
 - **Education:** BSc (Hons) in Cloud Computing — SLTC Research University (2024–Present); NVQ Level 4 in Software Development — VTA
 - **Experience:** Software Trainee (OJT) — Mahapola Port & Maritime Academy (2026–Present)
 - **Location:** Sri Lanka
 
 ## Key Specialties & Domains
-- **Cloud & DevOps:** Amazon Web Services (AWS EC2, S3, VPC, IAM), Docker Containerization, Linux Administration (Ubuntu/Debian, Bash automation), Vercel Edge & CI/CD Pipelines, Serverless Functions.
+- **Cloud & Deployment:** Docker (learning), Linux (basics), Vercel CI/CD Pipelines, Git & GitHub.
 - **Full-Stack Engineering:** TypeScript, React, Node.js, PHP (MVC architectures), Tailwind CSS, Leaflet Geospatial GIS Mapping.
 - **Data & Mobile:** MySQL (relational modeling & ACID transactions), PostgreSQL, Java Swing GUI with JDBC, Android Native Development.
 
-## Featured Production Projects
-1. **Route Rescue LK:** Live emergency roadside assistance and spatial hazard dispatch engine built with PHP, MySQL, AJAX, and Leaflet GIS mapping.
-2. **Mahapola Port & Maritime Academy LMS:** Enterprise institutional academic learning platform architected with PHP MVC, trainee tracking databases, and administrative record security.
-3. **The Blue Moon Resort Showcase:** Luxury hospitality web platform featuring high-fidelity responsive UI, real-time booking flows, and micro-interactions.
-4. **Hotel Companion Desktop App:** Java Swing desktop booking and institutional billing management system backed by relational JDBC drivers and transaction safety.
+## Featured Projects
+1. **Route Rescue LK:** Live emergency roadside assistance and spatial hazard dispatch engine built with Next.js, TypeScript, Supabase, Leaflet / Maps, and Vercel.
+2. **Mahapola Port & Maritime Academy LMS (In Development):** Institutional learning management system in development during OJT using PHP and MySQL for course materials and student access.
+3. **The Blue Moon Resort Showcase:** Luxury hospitality web platform featuring high-fidelity responsive UI, online booking flows, and micro-interactions.
+4. **Hotel Room Booking System (Desktop):** Java Swing desktop booking and institutional billing management system backed by relational JDBC drivers and transaction safety.
 
 ## Official Links & Contact
 - **Official Portfolio:** https://shakir-portfolio-web.vercel.app/
