@@ -61,6 +61,7 @@ export const FloatingContactPill: React.FC = () => {
         position: 'fixed',
         bottom: '24px',
         left: '50%',
+        width: 'max-content',
         transform: 'translateX(-50%)',
         zIndex: 90,
         pointerEvents: 'none',
