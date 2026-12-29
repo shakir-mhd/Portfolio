@@ -180,7 +180,7 @@ export const featuredProjects: Project[] = [
     genre: 'Full-Stack Web • Spatial Mapping • Geolocation',
     logline: 'Emergency road hazard & motorist assistance web platform connecting drivers across Sri Lanka with live hazard alerts, roadside mechanics, and route visualization. I built the complete system, both front end and back end.',
     stack: ['Next.js', 'TypeScript', 'Supabase', 'Leaflet / Maps', 'Vercel'],
-    poster: '/assets/projects/route-rescue-poster.png',
+    poster: '/assets/projects/route-rescue-poster.png?v=2',
     build: [
       'Architected live spatial reporting engine with Leaflet map markers, user geolocation radius queries, and emergency mechanic dispatch.',
       'Engineered responsive, mobile-first emergency workflows for drivers needing immediate breakdown support.',
